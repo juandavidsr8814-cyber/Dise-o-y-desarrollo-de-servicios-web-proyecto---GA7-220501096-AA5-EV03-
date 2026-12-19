@@ -153,7 +153,7 @@ async function actualizarSalon(req, res) {
       cambios.fotos = req.body.fotos;
     }
 
-    if (Array.isArray(req.extras)) {
+    if (Array.isArray(req.body.extras)) {
       cambios.extras = req.body.extras;
     }
 
